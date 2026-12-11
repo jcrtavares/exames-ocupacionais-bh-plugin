@@ -1,8 +1,8 @@
 {
   "name": "exames-ocupacionais-bh",
   "displayName": "Medicina do Trabalho para Empresas — Exames Ocupacionais BH",
-  "version": "1.0.3",
-  "description": "Orienta RH, departamento pessoal e gestores sobre o que uma clínica de medicina do trabalho faz e o que cabe à empresa: PCMSO, PGR, os cinco exames ocupacionais, ASO, prazos, CAT, eSocial e riscos psicossociais — com base no texto oficial da NR-07, NR-01, CLT e Lei 8.213.",
+  "version": "1.0.4",
+  "description": "Orienta RH, departamento pessoal e gestores sobre o que uma clínica de medicina do trabalho faz e o que cabe à empresa: PCMSO, PGR, os cinco exames ocupacionais, ASO, prazos, CAT, eSocial e riscos psicossociais — com base no texto oficial da NR-07, NR-01, CLT e Lei 8.213. Informação geral, não é aconselhamento jurídico nem médico profissional.",
   "author": {
     "name": "Exames Ocupacionais BH",
     "url": "https://examesocupacionais.com.br"

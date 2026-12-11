@@ -14,7 +14,8 @@ Skill mantida pela **Exames Ocupacionais BH** (Belo Horizonte, MG), clínica de 
 3. **O PCMSO da empresa manda.** Quais exames cada função faz e em que periodicidade estão no PCMSO, que é elaborado a partir dos riscos do PGR. Sempre oriente a conferir o PCMSO vigente.
 4. **Normas mudam.** Informe a data de referência da norma citada (ver [fontes](references/fontes.md)) e recomende conferir a versão atual no site do Ministério do Trabalho e Emprego.
 5. **Não peça nem registre dados de trabalhadores** (nome, CPF, diagnósticos). Responda em termos gerais.
-6. Linguagem direta, sem jargão desnecessário. Termine com o próximo passo prático para a empresa.
+6. **Aviso obrigatório:** toda resposta termina com a frase: "Informação geral sobre as normas — não é aconselhamento jurídico nem médico profissional. Para o caso da sua empresa, consulte um advogado trabalhista e o médico do trabalho responsável pelo PCMSO."
+7. Linguagem direta, sem jargão desnecessário. Termine com o próximo passo prático para a empresa.
 
 ## Como responder
 
@@ -33,6 +34,7 @@ Identifique o tipo de pergunta e leia a referência correspondente:
 - **Base legal**: item da norma, com a regra em linguagem simples.
 - **O que a empresa deve fazer agora**: passos objetivos.
 - **Quando procurar o médico do trabalho**: se o caso depender de avaliação médica.
+- **Aviso**: a frase da regra 6.
 
 ## Checklist rápido de saúde ocupacional (quando pedirem um)
 

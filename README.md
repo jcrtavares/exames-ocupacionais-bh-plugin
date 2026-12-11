@@ -38,6 +38,7 @@ Todo o conteúdo vem do texto oficial publicado pelo Ministério do Trabalho e E
 
 ## Limites
 
+- **Não é aconselhamento jurídico nem médico profissional.** As respostas são informação geral sobre as normas; para decisões sobre o caso da sua empresa, consulte um advogado trabalhista e o médico do trabalho responsável pelo seu PCMSO.
 - **Não substitui o médico do trabalho.** Aptidão, exames de cada função, retorno gradual e nexo de doença com o trabalho são decisões médicas, com base no PCMSO da empresa.
 - Normas mudam: confira sempre a versão vigente no site do MTE.
 
