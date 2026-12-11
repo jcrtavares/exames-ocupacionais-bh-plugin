@@ -1,0 +1,44 @@
+# Medicina do Trabalho para Empresas — Exames Ocupacionais BH
+
+![Exames Ocupacionais](assets/logo.png)
+
+Plugin para o Claude que ajuda **empresas brasileiras** — RH, departamento pessoal, gestores e técnicos de segurança do trabalho — a entender **o que uma clínica de medicina do trabalho faz** e **o que é obrigação da empresa** na saúde ocupacional.
+
+Mantido pela **Exames Ocupacionais BH**, clínica de medicina do trabalho em Belo Horizonte (MG): https://examesocupacionais.com.br
+
+## O que ele responde
+
+- Quais são os cinco exames ocupacionais obrigatórios (admissional, periódico, retorno ao trabalho, mudança de risco e demissional) e o prazo de cada um.
+- Quando o exame demissional pode ser dispensado.
+- O que o ASO precisa conter.
+- Quem é responsável pelo PCMSO e o que ele deve ter.
+- Como o PCMSO se liga ao PGR e o que mudou com os fatores de risco psicossociais na NR-01.
+- Prazo da CAT e eventos de SST no eSocial (S-2210, S-2220, S-2240).
+- Regras para MEI, ME e EPP dispensadas de PCMSO.
+- Um checklist de saúde ocupacional para a empresa.
+
+Cada resposta cita o item da norma (por exemplo, "NR-07, subitem 7.5.11").
+
+## Exemplos de pergunta
+
+- "Um funcionário ficou 40 dias afastado por cirurgia. Precisa de exame antes de voltar?"
+- "Quanto tempo depois da demissão posso fazer o exame demissional?"
+- "Minha empresa é ME. Preciso de PCMSO?"
+- "O que muda para o RH com os riscos psicossociais na NR-01?"
+
+## Fontes
+
+Todo o conteúdo vem do texto oficial publicado pelo Ministério do Trabalho e Emprego e pelo Planalto: NR-07, NR-01 (capítulo 1.5, em vigor desde 26/05/2026), CLT art. 168 e Lei 8.213/1991 art. 22. A lista completa, com links e datas, está em `skills/medicina-do-trabalho-para-empresas/references/fontes.md`.
+
+## Limites
+
+- **Não substitui o médico do trabalho.** Aptidão, exames de cada função, retorno gradual e nexo de doença com o trabalho são decisões médicas, com base no PCMSO da empresa.
+- Normas mudam: confira sempre a versão vigente no site do MTE.
+
+## Privacidade e dados
+
+Este plugin contém **apenas uma skill de texto** (instruções e referências em Markdown). Ele **não executa código, não acessa a internet, não se conecta a nenhum servidor e não coleta, armazena nem envia dados**. A skill orienta o Claude a não pedir dados pessoais de trabalhadores.
+
+## Licença
+
+Conteúdo sob licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0) — veja `LICENSE`. Os textos das normas citadas são atos oficiais públicos.
