@@ -1,7 +1,5 @@
 # Medicina do Trabalho para Empresas — Exames Ocupacionais BH
 
-![Exames Ocupacionais](assets/logo.png)
-
 Plugin para o Claude que ajuda **empresas brasileiras** — RH, departamento pessoal, gestores e técnicos de segurança do trabalho — a entender **o que uma clínica de medicina do trabalho faz** e **o que é obrigação da empresa** na saúde ocupacional.
 
 Mantido pela **Exames Ocupacionais BH**, clínica de medicina do trabalho em Belo Horizonte (MG): https://examesocupacionais.com.br
