@@ -9,6 +9,20 @@
   },
   "homepage": "https://examesocupacionais.com.br",
   "license": "CC-BY-4.0",
-  "keywords": ["medicina do trabalho", "saude ocupacional", "nr-07", "pcmso", "aso", "pgr", "nr-01", "esocial", "rh", "sst"],
-  "icon": "./.claude-plugin/icon.png"
+  "keywords": [
+    "medicina do trabalho",
+    "saude ocupacional",
+    "nr-07",
+    "pcmso",
+    "aso",
+    "pgr",
+    "nr-01",
+    "esocial",
+    "rh",
+    "sst"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/jcrtavares/exames-ocupacionais-bh-plugin",
+  "documentationUrl": "https://github.com/jcrtavares/exames-ocupacionais-bh-plugin#readme",
+  "supportUrl": "https://github.com/jcrtavares/exames-ocupacionais-bh-plugin/issues"
 }
