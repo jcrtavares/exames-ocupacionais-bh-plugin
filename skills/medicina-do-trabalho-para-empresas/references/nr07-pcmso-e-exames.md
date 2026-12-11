@@ -1,6 +1,6 @@
 # NR-07 — PCMSO e exames ocupacionais
 
-Fonte: NR-07 (Programa de Controle Médico de Saúde Ocupacional), texto oficial do MTE, redação dada pela Portaria SEPRT nº 6.734/2020, com alterações até a Portaria MTP nº 567/2022. Ver `fontes.md`.
+Fonte: NR-07 (Programa de Controle Médico de Saúde Ocupacional), texto oficial do MTE, redação dada pela Portaria SEPRT nº 6.734, de 2020, com alterações até a Portaria MTP nº 567, de 2022. Ver [fontes](fontes.md).
 
 ## Objetivo e alcance
 
@@ -43,7 +43,7 @@ c) indicar **médico do trabalho responsável** pelo PCMSO.
 
 ## Exames complementares
 
-- **7.5.12** — Exames laboratoriais previstos na NR devem ser feitos por laboratório que atenda à RDC/Anvisa nº 302/2005.
+- **7.5.12** — Exames laboratoriais previstos na NR devem ser feitos por laboratório que atenda à RDC da Anvisa nº 302, de 2005.
 - **7.5.13** — Os exames dos Quadros 1 e 2 do Anexo I (indicadores biológicos de agentes químicos) são feitos **a cada seis meses**, podendo ser antecipados ou postergados em até 45 dias, com justificativa técnica do médico responsável.
 - **7.5.14** — Em atividades sazonais, a periodicidade desses exames pode ser anual, junto com o período da atividade.
 - **7.5.15** — Os exames do Quadro 1 do Anexo I não são obrigatórios no admissional, retorno, mudança de risco e demissional.

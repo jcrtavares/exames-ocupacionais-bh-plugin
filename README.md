@@ -26,7 +26,15 @@ Cada resposta cita o item da norma (por exemplo, "NR-07, subitem 7.5.11").
 
 ## Fontes
 
-Todo o conteúdo vem do texto oficial publicado pelo Ministério do Trabalho e Emprego e pelo Planalto: NR-07, NR-01 (capítulo 1.5, em vigor desde 26/05/2026), CLT art. 168 e Lei 8.213/1991 art. 22. A lista completa, com links e datas, está em `skills/medicina-do-trabalho-para-empresas/references/fontes.md`.
+Todo o conteúdo vem do texto oficial publicado pelo Ministério do Trabalho e Emprego e pelo Planalto, conferido em 11 de dezembro de 2026:
+
+- NR-07 (PCMSO): https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-07-atualizada-2022-1.pdf
+- NR-01 (GRO, PGR e fatores de risco psicossociais; capítulo 1.5 em vigor desde 26 de maio de 2026): https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-1
+- Guia sobre fatores de riscos psicossociais (MTE): https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/guia-nr-01-revisado.pdf
+- Manual de interpretação do GRO da NR-1 (MTE, 2026): https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/manuais-e-publicacoes/2026/manual_gro_pgr_da_nr_1.pdf
+- CLT, art. 168: https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm
+- Lei nº 8.213, de 1991, art. 22 (CAT): https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm
+- eSocial: https://www.gov.br/esocial
 
 ## Limites
 

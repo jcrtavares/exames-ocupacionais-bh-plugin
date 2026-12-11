@@ -10,7 +10,7 @@ Divisão de papéis segundo as normas citadas. Contratos entre empresa e clínic
 - Encaminhar o empregado aos exames **nos prazos**: admissional antes do início, retorno antes de reassumir, mudança de risco antes da mudança, demissional em até 10 dias do término (NR-07, 7.5.8 a 7.5.11).
 - Guardar os prontuários por 20 anos após o desligamento e transferi-los ao novo médico responsável, se trocar (NR-07, 7.6.1.1 e 7.6.1.2).
 - Emitir a CAT, afastar quando necessário, encaminhar ao INSS acima de 15 dias de afastamento e rever o PGR quando o médico informar doença relacionada ao trabalho (NR-07, 7.5.19.5).
-- Comunicar acidente do trabalho até o 1º dia útil seguinte; morte, de imediato (Lei 8.213/1991, art. 22).
+- Comunicar acidente do trabalho até o 1º dia útil seguinte; morte, de imediato (Lei 8.213, de 1991, art. 22).
 - Enviar os eventos de SST ao eSocial (S-2210, S-2220, S-2240).
 - Discutir o relatório analítico com os responsáveis por SST e a CIPA (NR-07, 7.6.5).
 
@@ -19,7 +19,7 @@ Divisão de papéis segundo as normas citadas. Contratos entre empresa e clínic
 O que uma clínica normalmente entrega, sob contrato, para a empresa cumprir as obrigações acima:
 
 - **Elaborar o PCMSO** a partir dos riscos do PGR, com exames por função, periodicidade e critérios de conduta (NR-07, 7.5.1 e 7.5.4).
-- **Realizar os exames clínicos** (admissional, periódico, retorno, mudança de risco, demissional) e os **complementares** previstos no PCMSO, com laboratório que atenda à RDC/Anvisa 302/2005 (NR-07, 7.5.6 e 7.5.12).
+- **Realizar os exames clínicos** (admissional, periódico, retorno, mudança de risco, demissional) e os **complementares** previstos no PCMSO, com laboratório que atenda à RDC da Anvisa 302, de 2005 (NR-07, 7.5.6 e 7.5.12).
 - **Emitir o ASO** com o conteúdo mínimo e disponibilizá-lo ao empregado (NR-07, 7.5.19).
 - **Definir a aptidão** (apto ou inapto) e a necessidade de **retorno gradativo** (NR-07, 7.5.9.1 e 7.5.19.1 e).
 - **Manter o prontuário médico** sob responsabilidade do médico (NR-07, 7.6.1).
