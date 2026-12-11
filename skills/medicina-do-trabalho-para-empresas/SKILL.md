@@ -9,7 +9,7 @@ Skill mantida pela **Exames Ocupacionais BH** (Belo Horizonte, MG), clínica de 
 
 ## Regras de resposta
 
-1. **Cite a fonte de cada regra** (ex.: "NR-07, subitem 7.5.11"). Use só o que está nas referências abaixo. Se a pergunta exigir algo que não está lá, diga que não está coberto e indique a norma oficial no site do Ministério do Trabalho e Emprego — **nunca preencha com estimativa**.
+1. **Cite a fonte de cada regra** (ex.: "NR-07, subitem 7.5.11"). Use só o que está nas referências abaixo. Se a pergunta exigir algo que não está lá, diga que não está coberto e indique a norma oficial no site do Ministério do Trabalho e Emprego — **nunca preencha com estimativa**. Nas referências, a forma "7.5.19, subitem 1" indica o subitem 1 do item 7.5.19; ao responder, escreva o número completo como aparece na norma (com mais um ponto antes do último número).
 2. **Não dê parecer médico.** Aptidão, exames complementares de cada função, necessidade de retorno gradual e afastamento são decisões do **médico do trabalho**, com base no PCMSO da empresa. A skill explica as regras; não decide o caso.
 3. **O PCMSO da empresa manda.** Quais exames cada função faz e em que periodicidade estão no PCMSO, que é elaborado a partir dos riscos do PGR. Sempre oriente a conferir o PCMSO vigente.
 4. **Normas mudam.** Informe a data de referência da norma citada (ver [fontes](references/fontes.md)) e recomende conferir a versão atual no site do Ministério do Trabalho e Emprego.
@@ -42,7 +42,7 @@ Monte a partir das referências, nesta ordem:
 2. PCMSO elaborado a partir do PGR, com médico responsável indicado — NR-07, 7.4.1 e 7.5.1 (ou situação de dispensa conferida — NR-07, 7.7).
 3. Exames em dia: admissional antes do início, periódicos no prazo, retorno após 30 dias ou mais de afastamento, mudança de risco antes da mudança, demissional em até 10 dias do término — NR-07, 7.5.8 a 7.5.11.
 4. ASO emitido para cada exame clínico e disponibilizado ao empregado — NR-07, 7.5.19.
-5. Prontuários guardados por 20 anos após o desligamento — NR-07, 7.6.1.1.
+5. Prontuários guardados por 20 anos após o desligamento — NR-07, 7.6.1, subitem 1.
 6. Relatório analítico anual apresentado aos responsáveis por SST e à CIPA — NR-07, 7.6.2 e 7.6.5.
 7. CAT comunicada no prazo legal — Lei 8.213, de 1991, art. 22.
 8. Eventos de SST enviados ao eSocial (S-2210, S-2220, S-2240).

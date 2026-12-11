@@ -6,7 +6,7 @@ Fonte: NR-07 (Programa de Controle Médico de Saúde Ocupacional), texto oficial
 
 - **7.1.1** — O PCMSO protege e preserva a saúde dos empregados em relação aos riscos ocupacionais, **conforme a avaliação de riscos do PGR**.
 - **7.2.1** — Vale para organizações e órgãos públicos que tenham empregados regidos pela **CLT**.
-- **7.3.2.2** — O PCMSO **não deve ter caráter de seleção de pessoal**.
+- **7.3.2, subitem 2** — O PCMSO **não deve ter caráter de seleção de pessoal**.
 
 ## Responsabilidades do empregador (7.4.1)
 
@@ -33,7 +33,7 @@ c) indicar **médico do trabalho responsável** pelo PCMSO.
 |---|---|---|
 | **Admissional** | **Antes** de o empregado assumir as atividades | 7.5.8, I |
 | **Periódico** | Expostos a riscos do PGR e portadores de doenças crônicas que aumentem a suscetibilidade: **a cada ano** ou em intervalo menor, a critério do médico (condições hiperbáricas seguem o Anexo IV). Demais empregados: **a cada dois anos** | 7.5.8, II |
-| **Retorno ao trabalho** | **Antes** de reassumir as funções, quando ausente **30 dias ou mais** por doença ou acidente, ocupacional ou não. A avaliação deve definir se o retorno será gradativo | 7.5.9 e 7.5.9.1 |
+| **Retorno ao trabalho** | **Antes** de reassumir as funções, quando ausente **30 dias ou mais** por doença ou acidente, ocupacional ou não. A avaliação deve definir se o retorno será gradativo | 7.5.9 e 7.5.9, subitem 1 |
 | **Mudança de riscos ocupacionais** | Obrigatoriamente **antes da data da mudança** | 7.5.10 |
 | **Demissional** | Em até **10 dias** contados do término do contrato | 7.5.11 |
 
@@ -57,7 +57,7 @@ Os Anexos da NR-07 tratam de: agentes químicos (I), ruído (II), controle radio
 
 Para **cada exame clínico ocupacional**, o médico emite um ASO, que deve ser **comprovadamente disponibilizado ao empregado** e fornecido em papel quando ele pedir.
 
-Conteúdo mínimo (7.5.19.1):
+Conteúdo mínimo (7.5.19, subitem 1):
 
 a) razão social e CNPJ ou CAEPF da organização;
 b) nome completo do empregado, CPF e função;
@@ -67,25 +67,25 @@ e) definição de **apto ou inapto** para a função;
 f) nome e registro profissional do médico responsável pelo PCMSO, se houver;
 g) data, registro profissional e assinatura do médico que fez o exame.
 
-- **7.5.19.2** — Aptidão para atividades específicas, quando exigida por outras NR, deve constar no ASO.
-- **7.5.19.3** — Exame complementar sem exame clínico gera **recibo de entrega do resultado**, não ASO.
+- **7.5.19, subitem 2** — Aptidão para atividades específicas, quando exigida por outras NR, deve constar no ASO.
+- **7.5.19, subitem 3** — Exame complementar sem exame clínico gera **recibo de entrega do resultado**, não ASO.
 
 ## Quando um exame indica doença ou exposição excessiva
 
-- **7.5.19.4** — Possível exposição excessiva a agente do Quadro 1 do Anexo I: o médico responsável informa os responsáveis pelo PGR para reavaliar riscos e medidas de prevenção.
-- **7.5.19.5** — Constatada doença relacionada ao trabalho (ou agravamento) ou disfunção orgânica nos exames indicados, cabe à organização, após ser informada pelo médico responsável:
+- **7.5.19, subitem 4** — Possível exposição excessiva a agente do Quadro 1 do Anexo I: o médico responsável informa os responsáveis pelo PGR para reavaliar riscos e medidas de prevenção.
+- **7.5.19, subitem 5** — Constatada doença relacionada ao trabalho (ou agravamento) ou disfunção orgânica nos exames indicados, cabe à organização, após ser informada pelo médico responsável:
   a) emitir a **CAT**;
   b) afastar o empregado da situação ou do trabalho, quando necessário;
   c) encaminhar à **Previdência Social** quando o afastamento passar de **15 dias**;
   d) reavaliar os riscos e as medidas de prevenção no PGR.
-- **7.5.19.6.1** — O médico avalia se outros empregados nas mesmas condições precisam de exames.
+- **7.5.19, subitem 6.1** — O médico avalia se outros empregados nas mesmas condições precisam de exames.
 
 ## Documentação
 
 - **7.6.1** — Os dados dos exames ficam em **prontuário médico individual**, sob responsabilidade do médico responsável pelo PCMSO.
-- **7.6.1.1** — O prontuário deve ser mantido pela organização por, no mínimo, **20 anos após o desligamento**, salvo previsão diversa nos Anexos.
-- **7.6.1.2** — Ao trocar o médico responsável, os prontuários devem ser formalmente transferidos ao sucessor.
-- **7.6.1.3** — Prontuário eletrônico é permitido, atendidas as exigências do CFM.
+- **7.6.1, subitem 1** — O prontuário deve ser mantido pela organização por, no mínimo, **20 anos após o desligamento**, salvo previsão diversa nos Anexos.
+- **7.6.1, subitem 2** — Ao trocar o médico responsável, os prontuários devem ser formalmente transferidos ao sucessor.
+- **7.6.1, subitem 3** — Prontuário eletrônico é permitido, atendidas as exigências do CFM.
 
 ### Relatório analítico (7.6.2 a 7.6.6)
 
@@ -97,7 +97,7 @@ Elaborado **anualmente** pelo médico responsável, com no mínimo: número de e
 ## MEI, ME e EPP dispensadas de PCMSO (7.7)
 
 - **7.7.1** — As dispensadas de PCMSO (conforme NR-01, 1.8.6) **continuam obrigadas** a fazer e custear os exames **admissional, demissional e periódico a cada dois anos**.
-- **7.7.1.1** — Os empregados devem ser encaminhados a médico do trabalho ou a serviço especializado em medicina do trabalho registrado.
+- **7.7.1, subitem 1** — Os empregados devem ser encaminhados a médico do trabalho ou a serviço especializado em medicina do trabalho registrado.
 - **7.7.2** — A organização informa ao médico que está dispensada do PCMSO e que a função não apresenta riscos ocupacionais.
-- **7.7.3** — Cada exame gera ASO, com o conteúdo mínimo de 7.5.19.1.
+- **7.7.3** — Cada exame gera ASO, com o conteúdo mínimo de 7.5.19, subitem 1.
 - **7.7.4** — Relatório analítico não é exigido para MEI nem para ME e EPP dispensadas.

@@ -21,7 +21,7 @@ O exame médico é **obrigatório e por conta do empregador** na admissão, na d
 - A empresa (ou o empregador doméstico) deve comunicar o acidente do trabalho à Previdência Social **até o primeiro dia útil seguinte ao da ocorrência**.
 - Em caso de **morte**, a comunicação é **imediata** à autoridade competente.
 - A falta de comunicação sujeita a empresa a **multa**, aumentada nas reincidências.
-- A NR-07 (7.5.19.5) também manda emitir CAT quando o exame ocupacional constata doença relacionada ao trabalho ou seu agravamento.
+- A NR-07 (7.5.19, subitem 5) também manda emitir CAT quando o exame ocupacional constata doença relacionada ao trabalho ou seu agravamento.
 
 Tipos usuais de CAT: **inicial** (primeira comunicação de acidente, doença ou óbito), **de reabertura** (afastamento por agravamento de lesão) e **de óbito** (falecimento posterior à CAT inicial).
 
